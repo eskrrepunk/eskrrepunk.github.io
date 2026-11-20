@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eshkrrepunk — Full-Stack Developer</title>
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --card: #141416;
+      --card-border: #232326;
+      --text-main: #f4f4f5;
+      --text-muted: #8e8e93;
+      --tag-bg: #1e1e22;
+      --accent: #32d74b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 32px;
+      width: 100%;
+      max-width: 440px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Шапка профиля */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--card-border);
+      background-color: var(--tag-bg);
+    }
+
+    .title-group h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .role {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 2px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+      background: var(--tag-bg);
+      padding: 4px 10px;
+      border-radius: 99px;
+      margin-top: 8px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background-color: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    /* Секции */
+    .section {
+      margin-top: 24px;
+    }
+
+    .section-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    /* Стек технологий */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background-color: var(--tag-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-main);
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+
+    .tag:hover {
+      border-color: #3f3f46;
+      transform: translateY(-1px);
+    }
+
+    /* Языки и время */
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--tag-bg);
+      padding: 10px 14px;
+      border-radius: 12px;
+    }
+
+    .info-muted {
+      color: var(--text-muted);
+      font-size: 13px;
+    }
+
+    #clock {
+      font-variant-numeric: tabular-nums;
+      font-weight: 500;
+    }
+
+    /* Ссылки / Контакты */
+    .links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 28px;
+    }
+
+    .link-btn {
+      text-decoration: none;
+      color: var(--text-main);
+      background-color: var(--tag-bg);
+      border: 1px solid var(--card-border);
+      text-align: center;
+      padding: 10px 8px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 500;
+      transition: background-color 0.2s, border-color 0.2s;
+    }
+
+    .link-btn:hover {
+      background-color: #27272a;
+      border-color: #3f3f46;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <!-- Профиль -->
+    <div class="header">
+      <img src="photo_2026-06-21_13-31-13.jpg" alt="Avatar" class="avatar">
+      <div class="title-group">
+        <h1>Eshkrrepunk</h1>
+        <div class="role">Full-Stack Developer</div>
+        <div class="status">
+          <span class="status-dot"></span>
+          <span>Open to work</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Стек -->
+    <div class="section">
+      <div class="section-title">Stack</div>
+      <div class="tags">
+        <span class="tag">TypeScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Next.js</span>
+        <span class="tag">Tailwind CSS</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Python</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Redis</span>
+        <span class="tag">Docker</span>
+        <span class="tag">Git</span>
+      </div>
+    </div>
+
+    <!-- Языки -->
+    <div class="section">
+      <div class="section-title">Languages</div>
+      <div class="info-row">
+        <div class="info-item">
+          <span>🇷🇺 Russian</span>
+          <span class="info-muted">Native</span>
+        </div>
+        <div class="info-item">
+          <span>🇬🇧 English</span>
+          <span class="info-muted">B1</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Часовой пояс -->
+    <div class="section">
+      <div class="section-title">Timezone</div>
+      <div class="info-item">
+        <span>🕐 Moscow <span class="info-muted">(UTC+3)</span></span>
+        <span id="clock">--:--</span>
+      </div>
+    </div>
+
+    <!-- Контакты -->
+    <div class="links">
+      <a href="https://github.com/eskrrepunk" target="_blank" class="link-btn">GitHub</a>
+      <a href="mailto:a9291061955@gmail.com" class="link-btn">Email</a>
+      <a href="https://t.me/eshkrrepunk" target="_blank" class="link-btn">Telegram</a>
+    </div>
+  </main>
+
+  <script>
+    function updateMoscowTime() {
+      const now = new Date();
+      const options = {
+        timeZone: 'Europe/Moscow',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+      };
+      document.getElementById('clock').textContent = now.toLocaleTimeString('ru-RU', options);
+    }
+    updateMoscowTime();
+    setInterval(updateMoscowTime, 1000);
+  </script>
+
+</body>
+</html>
